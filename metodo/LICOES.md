@@ -17,6 +17,11 @@ Formato:
 
 ---
 
+## 2026-12-02 — analises/2026-12-02-* (lote de treino de roteiro, 12 vídeos) → promovida
+- **Eu fazia:** roteiro partindo do esqueleto de um único vídeo analisado, com voz e formato misturados (a referência de formato era o vídeo de 2026-10-28).
+- **O certo é:** "esqueça tudo que você tinha com relação a formato validado e utilize esses formatos validados aí para criação de conteúdo." "Não pega como base para criar os seus padrões a tonalidade de voz… essa skill eu quero que seja algo na qual eu coloque a identidade do meu cliente e você use a identidade do meu cliente, a estrutura que ele fala, o jeito que ele é, e molde a forma com a qual ele fala para trazer um formato validado."
+- **Regra geral:** o cânone de formato é `metodo/FORMATOS-VALIDADOS.md` (8 formatos, ganchos, câmera, cortes, elementos na tela, b-roll, storytelling, CTAs). A voz vem de `clientes/<cliente>/IDENTIDADE.md`. Roteiros trazem direção de câmera completa por cena. Ao analisar, olhar sempre: estrutura, ganchos, cortes no meio, transições, movimentos de câmera, enquadramentos, elementos que passam na tela, b-roll, construção narrativa e a forma como o assunto é abordado.
+
 ## 2026-10-28 — roteiros/2026-10-28-efeito-sonoro-conteudo.md (prancheta)
 - **Eu disse:** quadros soltos em cartões, um por enquadramento, com um boneco de círculos segurando microfone.
 - **O certo é:** "o ideal é que seja de fato como se fosse cada página, em uma folha horizontal: do lado esquerdo o frame (o ângulo) e do lado direito as falas daquela faixa de tempo. Pode mostrar um ângulo ou quatro." Boneco anônimo — "ninguém saber quem é" —, sem ser humanoide detalhado, sem microfone.

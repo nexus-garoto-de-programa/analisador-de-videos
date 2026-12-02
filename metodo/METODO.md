@@ -12,6 +12,9 @@ Este é o jeito de assistir a um vídeo. Ele **evolui**: cada correção vira um
 > Regras aprendidas com as correções. Valem mais do que qualquer coisa abaixo.
 > Formato: `- [AAAA-MM-DD] regra (origem: analises/<pasta>)`
 
+- [2026-12-02] **Formato validado = só o cânone `metodo/FORMATOS-VALIDADOS.md`** (lote de 12 vídeos escolhidos pelo dono). Todo roteiro parte de um formato de lá; esquecer qualquer referência de formato anterior. (origem: analises/2026-12-02-*)
+- [2026-12-02] **Voz é do cliente, mecânica é do formato.** Dos vídeos de referência vêm estrutura, gancho, cortes, transições, câmera, enquadramento, elementos na tela, b-roll, construção narrativa e ângulo do assunto. **Nunca** tom de voz, velocidade, vocabulário, jeito de ser, piadas ou assinatura de quem aparece neles: isso vem de `clientes/<cliente>/IDENTIDADE.md`. (origem: analises/2026-12-02-*)
+- [2026-12-02] Roteiros saem com **direção completa por cena**: cenário/locação, enquadramento, movimento, transição de entrada, b-roll/elemento na tela, além de fala, texto e som. (origem: analises/2026-12-02-*)
 - [2026-10-28] Roteiros: o dono fala "conteúdos" / "conteúdos estratégicos", **nunca** "vídeo de empresa" ou "vídeo do seu negócio". Vale para fala, texto na tela e legenda do post. (origem: roteiros/2026-10-28-efeito-sonoro-conteudo.md)
 - [2026-10-28] Roteiros e pranchetas: formato **sempre 9:16 (Reels)**, gravado em pé. Nunca incluir orientação para câmera deitada/16:9 ou outro formato, a não ser que o dono avise que aquele conteúdo é diferente. (origem: roteiros/2026-10-28-efeito-sonoro-conteudo.md)
 
@@ -60,6 +63,7 @@ Classifique o gancho em um ou mais tipos:
 ### 4. Estrutura narrativa
 Divida em blocos com tempo de início e fim, com nome funcional:
 `gancho` → `contexto` → `desenvolvimento` (passos/itens) → `virada` → `payoff` → `CTA`.
+**Ângulo de abordagem**: como o assunto é atacado (hipótese criativa, tendência, case, ficção/metáfora, ciência, crítica, bastidor, dica direta) — ver `FORMATOS-VALIDADOS.md` seção 2.
 Diga qual estrutura-mãe o vídeo segue: problema-agitação-solução, antes/depois, lista,
 tutorial, história (situação-conflito-resolução), mito × verdade, comparação, POV, reação, desafio.
 
@@ -71,6 +75,8 @@ Para cada efeito: **o quê**, **quando** (segundo) e **para quê**.
 - Camadas: b-roll, picture-in-picture, green screen, prints, emojis/stickers, setas, círculos, barras de progresso.
 - Legendas dinâmicas: fonte, cor, palavra destacada, animação (pop, karaokê), posição, quantas palavras por vez.
 - Imagem: enquadramento (close, plano médio, aberto), ângulo, luz, cor/filtro, tipo de câmera (selfie, tripé, POV, câmera na mão).
+- Direção de câmera: quantos ângulos da pessoa, cenário-base × saídas, movimentos (caminhar para a câmera, câmera recuando, punch-in), composição (através de objetos, camadas, escala). Use o vocabulário de `FORMATOS-VALIDADOS.md` seção 4.
+- Códigos visuais: o que muda de registro (P&B, janelas, tela dividida, legenda de filme) e o que cada um significa.
 - Cenário e figurino: o que comunica.
 
 ### 6. Som

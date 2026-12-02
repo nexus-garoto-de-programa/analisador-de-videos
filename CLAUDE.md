@@ -14,6 +14,7 @@ como o dono analisaria e depois cria roteiros na mesma estrutura. O método é t
 - **pt-BR** em tudo que o usuário lê. Código em inglês ou português, como já está.
 - **Nunca invente o que não viu.** Se o download falhar, pare e explique; não analise só pela legenda.
   Cada observação tem tempo; hipóteses são marcadas.
+- **Roteiro = formato validado + voz do cliente.** A mecânica vem de `metodo/FORMATOS-VALIDADOS.md`; o tom, o vocabulário e o jeito de ser vêm de `clientes/<cliente>/IDENTIDADE.md`. Nunca copiar o tom de quem aparece nos vídeos de referência.
 - **O método manda**: `metodo/METODO.md` (Regras do dono primeiro) e `metodo/LICOES.md` são lidos
   antes de toda análise. Correções do dono sempre viram lição (skill `treinar`).
 - Vídeos, áudio e frames **não vão para o git** (`.gitignore`). Vão: `analise.md`,
@@ -31,7 +32,8 @@ como o dono analisaria e depois cria roteiros na mesma estrutura. O método é t
   transcreve (faster-whisper), tenta reconhecer a música (Shazam) e escreve `relatorio_tecnico.md`.
   Só mede; a interpretação é do Claude.
 - `scripts/setup.sh` — cria `.venv` com as dependências (roda no início de cada sessão).
-- `metodo/` — `METODO.md` (as 10 lentes + Regras do dono), `LICOES.md`, `MEU-PERFIL.md`.
+- `metodo/` — `METODO.md` (as 10 lentes + Regras do dono), `LICOES.md`, `MEU-PERFIL.md` e **`FORMATOS-VALIDADOS.md`** (o cânone de formato: todo roteiro parte dele).
+- `clientes/` — uma pasta por cliente com `IDENTIDADE.md` (a voz dos roteiros). Modelo em `clientes/_modelo/`.
 - `templates/` — `analise.md`, `roteiro.md`, `prancheta.html`.
 - `marca/` — design system da Nexus (`MARCA.md`, `tokens.css`, logo e símbolo). Todo material visual usa a marca.
 - `analises/` — uma pasta por vídeo + `INDICE.md`. `roteiros/` — roteiros gerados.
