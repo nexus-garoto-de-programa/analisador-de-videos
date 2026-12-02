@@ -3,9 +3,13 @@
 Uma linha por vídeo, o mais recente no topo. ⭐ = aprovada pelo dono (usada como exemplo
 de referência nas próximas análises).
 O lote "treino" de 2026-12-02 é a base do cânone de formatos (`metodo/FORMATOS-VALIDADOS.md`).
+As refs. da Lexitech (@escavadorbusiness) dão **tema e arco**, não formato: o formato vem sempre do cânone.
 
 | Data | Pasta | Autor | Formato | Tipo de gancho | Estrutura | Status |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | [2026-12-02-DZs07j2zzGK](2026-12-02-DZs07j2zzGK/analise.md) | @escavadorbusiness | talking head + lista (especialista) | identificação · medo/erro | erro comum → 4 regras com metáfora → virada → produto aliado → pergunta (40% coment.) | rascunho · tema Lexitech (ref. 7) |
+| 2026-12-02 | [2026-12-02-DdpB0EfsAaS](2026-12-02-DdpB0EfsAaS/analise.md) | @escavadorbusiness | talking head + lista (especialista) | medo/erro · autoridade | gancho → vinheta → apresentação → 3 itens → virada → produto → 3 CTAs (o que NÃO fazer) | rascunho · tema Lexitech (ref. 6) |
+| 2026-12-02 | [2026-12-02-DeHRCHbtSCV](2026-12-02-DeHRCHbtSCV/analise.md) | @escavadorbusiness | talking head (manifesto, CEO) | polêmica · autoridade · curiosidade | senso comum → pergunta → dor → 3 itens → ganho → definição → série | rascunho · tema Lexitech (ref. 5) |
 | 2026-12-02 | [2026-12-02-DfH1UP1xMFR](2026-12-02-DfH1UP1xMFR/analise.md) | @tay.ldantas | ciência que valida (F7) | identificação · validação | tese elogiosa → lista c/ intruso → ciência → absolvição → envio | rascunho · treino |
 | 2026-12-02 | [2026-12-02-Dfk7PWAxYyw](2026-12-02-Dfk7PWAxYyw/analise.md) | @tay.ldantas | "se eu fosse criar" em locação (F1) | curiosidade · promessa | premissa → errado → 3 formatos encenados → humor → CTA | rascunho · treino |
 | 2026-12-02 | [2026-12-02-DSbA3z8DYKc](2026-12-02-DSbA3z8DYKc/analise.md) | @tay.ldantas | ensaio cultural (F6) | provocação inclusiva | provocação → estudo → mecanismo encenado → regra de três → metalinguagem | rascunho · treino |
