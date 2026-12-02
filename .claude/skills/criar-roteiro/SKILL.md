@@ -34,23 +34,29 @@ não copie tom, velocidade, vocabulário, piadas ou assinatura de quem aparece n
 - Rode o **checklist "fora da curva"** (seção 13 do cânone) antes de entregar e corrija o que falhar.
 - Preencha `templates/roteiro.md` e salve em `roteiros/AAAA-MM-DD-<cliente>-<tema>.md`.
 
-## Prancheta de enquadramento (sempre junto do roteiro)
-Material para o dono, o videomaker e o editor (e para imprimir).
-- Copie `templates/prancheta.html` para `roteiros/AAAA-MM-DD-<cliente>-<tema>-prancheta.html` e troque só os dados
-  `ROTEIRO`, `REFERENCIA` (link do vídeo de referência do formato, clicável no topo da folha 1 e na folha de gravação
-  e edição), `CENAS`, `FOLHAS` e `FECHAMENTO` no `<script>`.
-- **Folhas A4 deitadas**, uma por faixa de tempo (~3 folhas para ~30 s): à esquerda, de 1 a 4 quadros
-  dos ângulos daquela faixa (9:16, grade 3×3, linha dos olhos, onde entra o texto, interface do Instagram);
-  à direita, as falas da faixa com tempo, ângulo e uma linha discreta de "tela" e "som".
-- Identidade **Nexus** (`marca/MARCA.md`): o modelo já vem com cores, fonte, logo e símbolo; não troque.
-  O destaque das legendas no vídeo é o roxo da marca.
-- O boneco é uma **silhueta anônima** (sem rosto, sem microfone, sem detalhes). Formato sempre 9:16.
-- Última folha: "Ordem de gravação" (videomaker) e "Para o editor": "A intenção (não pode faltar)" e
-  "Fica a seu critério". O dono confia na criatividade do editor: oriente a intenção, não trave.
-- Gere o PDF (Playwright `page.pdf`, `preferCSSPageSize`) e um PNG das folhas ao lado do HTML.
-- Publique a página como Artifact **com o botão "Exportar PDF"**: `capabilities: {downloads: true}` e
-  `files: {"prancheta.pdf": "<caminho do PDF>"}` (ajuste `PDF.nome` no script). Toda vez que o PDF mudar,
-  publique de novo com o `files`. Ponha os links no topo do roteiro.
+## Prancheta de gravação (sempre junto do roteiro)
+Material para o dono, para quem grava e para quem edita (e para imprimir). Tem que ser **fácil de ler**: leitura
+linear, uma ideia por bloco, nada de "painel de avião".
+- Copie `templates/prancheta.html` para `roteiros/AAAA-MM-DD-<cliente>-<tema>-prancheta.html` e troque **só o bloco
+  de dados** no `<script>`: `ROTEIRO`, `PDF`, `REFERENCIA`, `ENQUADRAMENTOS`, `MATERIAIS`, `CENAS`, `GRAVACAO`, `EDICAO`.
+  Se precisar de um desenho novo (objeto, plano), acrescente em `DESENHOS`. Troque `--tela` pela cor de destaque do cliente.
+- **Ordem fixa das páginas (A4 deitado)**, com a etapa marcada no topo de todas:
+  1. **Visão geral** — o roteiro em si (título, duração, pilar, objetivo, formato, cenário, a ideia em uma frase), **os
+     enquadramentos** (cada câmera desenhada uma vez, com uma letra A, B, C… que é usada no documento inteiro, como montar
+     e em que cenas entra) e a faixa do vídeo inteiro, cena por cena.
+  2. **Materiais** — checklist do que precisa existir no dia: objetos de cena, impressos, equipamento, pessoas e
+     liberações, figurino; com quantidade e em que cena aparece.
+  3. **Cenas** — uma linha por cena, sempre na mesma ordem: nº e tempo → quadro(s) → câmera + o que acontece + fala →
+     na tela e som. 4 cenas por página.
+  4. **Gravação** — ordem de gravação por montagem de câmera (não na ordem do vídeo), com takes marcáveis.
+  5. **Edição** — a intenção (não pode faltar), o padrão visual e o que fica a critério do editor.
+- Silhueta anônima (sem rosto, sem microfone). Sempre 9:16. Identidade **Nexus** na estrutura; o destaque do texto na
+  tela usa a cor do cliente.
+- Gere o PDF (Playwright `page.pdf`, `preferCSSPageSize`) e um PNG ao lado do HTML; confira que o PDF tem uma página por
+  folha (sem página em branco nem layout de celular).
+- Publique como Artifact **com o botão "Exportar PDF"**: `capabilities: {downloads: true}` e
+  `files: {"prancheta.pdf": "<caminho do PDF>"}` (ajuste `PDF.nome`). Toda vez que o PDF mudar, publique de novo com o
+  `files`. Ponha os links no topo do roteiro.
 
 ## Entregar
 - Roteiro novo nasce com status `rascunho`. Quando o dono aprovar, siga a skill `treinar`

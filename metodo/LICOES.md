@@ -17,6 +17,11 @@ Formato:
 
 ---
 
+## 2026-12-02 — roteiros/2026-12-02-lexitech-vida-de-um-dado-prancheta.html → promovida
+- **Eu fiz:** prancheta com folhas por faixa de tempo, vários quadros, chips, faixa colorida, legenda de grade/olhos/interface, falas com "tela" e "som" misturados.
+- **O certo é:** "as pranchetas… estão muito, muito, muito confusas… se fosse o meu editor, eu não conseguiria entender como editar… parece um painel de avião… não sei onde é que eu começo a leitura, não sei quando eu termino." "É interessante ter uma página principal… antes da primeira folha, que fala sobre o próprio roteiro em si, e os takes, os enquadramentos e os frames." "Uma parte falando sobre materiais… físicos… para quando fazer a captação não faltar nada."
+- **Regra geral:** prancheta com leitura linear e etapas marcadas: 1 Visão geral (roteiro + enquadramentos com letras + faixa das cenas) → 2 Materiais (checklist físico) → 3 Cenas (uma linha por cena, sempre na mesma ordem) → 4 Gravação (takes por montagem de câmera) → 5 Edição. Uma ideia por bloco; sem elementos decorativos que não ajudem a gravar ou editar.
+
 ## 2026-12-02 — roteiros/2026-12-02-lexitech-vida-de-um-dado.md
 - **Eu fiz:** roteiro com o cenário-base "escritório" e quase nenhuma saída visual; a personificação do dado ficou só na fala.
 - **O certo é:** "nesse cliente da Lexitech, o cenário vai ser um escritório… uma parede branca… o fundo não vai ser muito bem elaborado. Então, trazer objetos para incrementar a criação do conteúdo talvez seja interessante. Todos os conteúdos deles vão ser nesse mesmo ambiente."
@@ -35,7 +40,7 @@ Formato:
 ## 2026-10-28 — roteiros/2026-10-28-efeito-sonoro-conteudo.md (prancheta)
 - **Eu disse:** quadros soltos em cartões, um por enquadramento, com um boneco de círculos segurando microfone.
 - **O certo é:** "o ideal é que seja de fato como se fosse cada página, em uma folha horizontal: do lado esquerdo o frame (o ângulo) e do lado direito as falas daquela faixa de tempo. Pode mostrar um ângulo ou quatro." Boneco anônimo — "ninguém saber quem é" —, sem ser humanoide detalhado, sem microfone.
-- **Regra geral:** prancheta = folhas A4 deitadas por faixa de tempo (ângulos à esquerda, falas à direita, com uma linha discreta de tela/som), silhueta anônima, última folha com ordem de gravação e notas para o editor.
+- **Regra geral:** prancheta = folhas A4 deitadas por faixa de tempo (ângulos à esquerda, falas à direita, com uma linha discreta de tela/som), silhueta anônima, última folha com ordem de gravação e notas para o editor. _(substituída em 2026-12-02 pelo modelo novo de prancheta: visão geral → materiais → cenas → gravação → edição)_
 
 ## 2026-10-28 — roteiros/2026-10-28-efeito-sonoro-conteudo.md (prancheta) → promovida
 - **Eu disse:** quadro "Se a câmera estiver deitada (16:9)", com recorte 9:16 e zoom digital em 4K.
