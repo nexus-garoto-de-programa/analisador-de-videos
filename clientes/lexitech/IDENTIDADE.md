@@ -47,7 +47,8 @@
 - **No vídeo:** palavras-chave grandes em laranja a cada 5–10 s; lower third com base grafite e fio laranja; fechamento com fade para grafite e logo. Símbolo (3 ondas laranja) pode vazar como marca d'água (laranja 10–15% sobre grafite).
 - **Prancheta:** continua com a marca Nexus; só os destaques de texto nos desenhos usam o laranja da Lexitech.
 - **Cenário (único, para todos os conteúdos):** escritório da Lexitech, **parede/fundo branco** com iluminação montada. O fundo não vai ser elaborado e **não muda de um conteúdo para outro**.
-- **Como variar com cenário único:** a variação vem de **objetos de cena** (cada conteúdo tem o seu objeto-símbolo), de uma **mesa** à frente de quem grava (vira a superfície dos planos de cima e dos macros), dos 2 ângulos (frontal e 3/4), dos planos **de cima (top-down) e macro** na mesa, das telas do sistema e do bastidor da equipe. Superfície sugerida: mesa escura (grafite ou madeira escura) para o laranja e os objetos destacarem sobre o fundo branco.
+- **Como variar com cenário único:** a variação vem dos 2 ângulos (frontal e 3/4), das **telas do sistema** em janela no terço de cima (a parede branca deixa esse espaço livre), do **bastidor da equipe** e de **objetos simples** que já existem no escritório ou saem de uma impressora comum. A mesa é a que já existe lá.
+- **Produção é simples (não é Hollywood):** celulares, tripés, gravações de tela, b-roll da equipe e objetos do escritório. Nada de mandar fazer, comprar ou alugar; sem teleprompter, mesa especial, suporte ou lente.
 - **Figurino:** profissional, sóbrio (sem estampa que roube a cena).
 
 ## Recursos de gravação
@@ -66,6 +67,8 @@
 - Busca por nome no banco de testemunhas: confirmar o que a ferramenta mostra.
 - Periodicidade de atualização ("andamentos até 3 vezes ao dia"): confirmar antes de usar.
 - Página de dados do site em construção: CTA para o site só quando existir.
+- **Modalidades de contratação** (consulta na plataforma? integração com o sistema do cliente? relatório?): confirmar antes de citar a "outra modalidade".
+- **Ticket:** o produto para empresas tem ticket alto (parecido com o da Vinci, a partir de ~R$ 45 mil). Falar a língua de quem decide: risco, tempo do time, decisão.
 
 ## CTA preferido e ofertas
 - **Um só por conteúdo:** pergunta específica e fácil sobre a realidade de quem assiste ("Na sua empresa, vocês…? Comenta aqui") **ou** mandar para alguém nomeado ("Manda pra quem cuida da compra de dados aí na empresa").

@@ -19,6 +19,11 @@ não copie tom, velocidade, vocabulário, piadas ou assinatura de quem aparece n
    um vídeo analisado, use o esqueleto daquela análise. Pode combinar ("gancho do F7 + estrutura do F2").
 
 ## Como escrever
+- **Nunca explique ao público o básico do mercado dele.** Mostre **como a empresa faz** e **o que quem compra ganha**:
+  cada etapa termina no ganho do cliente, e um bloco deixa a vantagem competitiva **tátil** (situação concreta +
+  imagem que dá para ver). Em serviço de ticket alto, fale a língua de quem decide (risco, tempo do time, decisão).
+- **Quando houver vídeo de referência, liste tudo o que ele tem** (gancho, etapas, entregável na tela, equipe,
+  outra modalidade, fecho) e confira, item por item, se entrou no roteiro.
 - Siga o esqueleto do formato: mesmos blocos, mesma proporção de tempo, mesmo tipo de gancho, ritmo em ondas
   (rajada + plano longo), mesmo tipo de CTA e de "respiro" antes dele.
 - Preencha as frases-molde com as palavras do cliente (use os exemplos de fala reais do `IDENTIDADE.md`).
@@ -44,7 +49,8 @@ linear, uma ideia por bloco, nada de "painel de avião".
   1. **Visão geral** — o roteiro em si (título, duração, pilar, objetivo, formato, cenário, a ideia em uma frase), **os
      enquadramentos** (cada câmera desenhada uma vez, com uma letra A, B, C… que é usada no documento inteiro, como montar
      e em que cenas entra) e a faixa do vídeo inteiro, cena por cena.
-  2. **Materiais** — checklist do que precisa existir no dia: objetos de cena, impressos, equipamento, pessoas e
+  2. **Materiais** — só o simples (o que já existe num escritório ou sai de uma impressora comum; celulares, tripés,
+     gravações de tela, b-roll da equipe). Checklist do que precisa existir no dia: objetos, impressos, equipamento, pessoas e
      liberações, figurino; com quantidade e em que cena aparece.
   3. **Cenas** — uma linha por cena, sempre na mesma ordem: nº e tempo → quadro(s) → câmera + o que acontece + fala →
      na tela e som. 4 cenas por página.

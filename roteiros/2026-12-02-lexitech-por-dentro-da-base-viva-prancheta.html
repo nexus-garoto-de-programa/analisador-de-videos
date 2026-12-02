@@ -136,138 +136,123 @@ button.cta:disabled { opacity: .6; cursor: progress; }
 <script>
 /* ================= DADOS DO ROTEIRO (troque só esta parte) ================= */
 const ROTEIRO = {
-  titulo: "A vida de um dado jurídico",
+  titulo: "Por dentro da base viva",
   cliente: "Lexitech",
-  subtitulo: "Roteiro 1 · o dado jurídico como personagem: ele nasce, envelhece, é buscado e chega até quem decide.",
-  duracao: "~63 s · 11 cenas · Reels 9:16",
+  subtitulo: "Roteiro 1 · o passo a passo de como a Lexitech faz um dado jurídico chegar fresco, e a vantagem que isso dá para quem decide.",
+  duracao: "~67 s · 10 cenas · Reels 9:16",
   pilar: "Tecnologia própria (valor nº 1)",
   objetivo: "Explicar o que é uma base viva e por que a idade da informação importa",
-  formato: "F8 · por dentro do processo, com objetos de cena",
-  cenario: "Escritório, parede branca, mesa escura à frente. Pessoa sentada.",
-  ideia: "Um cartão impresso é a “certidão de nascimento” do dado. Ele recebe o carimbo do tribunal, envelhece ao lado de uma ampulheta, entra no fichário da base e é empurrado pela mesa até quem assiste.",
+  formato: "F8 · por dentro do processo (entrevista com 2 câmeras + telas do sistema no terço de cima + equipe)",
+  cenario: "Escritório da Lexitech, parede branca, pessoa sentada. Deixar o terço de cima livre: é onde entram as telas.",
+  ideia: "Uma pessoa da Lexitech conta, etapa por etapa, o que a empresa faz com o dado (monitora, captura, organiza, cruza) e, em cada etapa, o que o cliente ganha. Cada etapa aparece numa tela do sistema acima da cabeça dela. O ponto alto é a vantagem na prática: a consulta mostrando o andamento desta semana.",
 };
-const PDF = { arquivo: "prancheta.pdf", nome: "prancheta-vida-de-um-dado-lexitech.pdf" };
+const PDF = { arquivo: "prancheta.pdf", nome: "prancheta-por-dentro-da-base-viva-lexitech.pdf" };
 const REFERENCIA = { url: "https://www.instagram.com/p/DbHHrRGRRRg/", nome: "Formato F8 · por dentro do processo" };
 
-/* Os enquadramentos (letras usadas em todo o documento). desenho = nome em DESENHOS. */
 const ENQUADRAMENTOS = [
-  { cod: "A", nome: "Frontal", desenho: "A", como: "Sentada atrás da mesa, falando com a lente. Médio (do peito para cima); em algumas cenas, close." },
-  { cod: "B", nome: "Perfil 3/4", desenho: "B", como: "Câmera a ~45°, mais perto. Olha para quem entrevista, que fica ao lado da câmera A." },
-  { cod: "C", nome: "Mesa de cima", desenho: "C", como: "Câmera apontada para baixo, sobre a mesa. Só aparecem as mãos e os objetos." },
-  { cod: "D", nome: "Macro", desenho: "D", como: "Bem perto do objeto, com troca de foco (rack focus)." },
-  { cod: "E", nome: "Bastidor", desenho: "E", como: "Câmera na mão: equipe trabalhando, monitores, mãos no teclado. ~3 s por plano." },
+  { cod: "A", nome: "Frontal", desenho: "A-janela", como: "Celular no tripé, de frente, falando com a lente. Médio (do peito para cima), com a parede branca livre acima da cabeça para a tela entrar." },
+  { cod: "B", nome: "Perfil 3/4", desenho: "B-janela", como: "Segundo celular a ~45°, mais perto. Olha para quem entrevista, que fica ao lado do celular A. Troca de etapa = troca de câmera." },
+  { cod: "E", nome: "Bastidor", desenho: "E-sala", como: "Celular na mão, andando pelo escritório: equipe nas mesas, mãos no teclado, monitores. ~2–3 s por plano." },
+  { cod: "T", nome: "Tela do sistema", desenho: "T", como: "Não é câmera: é a gravação de tela do sistema (dados fictícios), que o editor põe numa janela no terço de cima." },
 ];
 
-/* Materiais físicos e de produção. cenas = onde aparece. */
 const MATERIAIS = [
-  { grupo: "Objetos de cena", itens: [
-    { item: "Cartão “certidão do dado”", qtd: "6 un.", cenas: "1–7", detalhe: "Papel encorpado off-white, ~10 × 15 cm. 2 iguais para a cena 4; o resto de reserva." },
-    { item: "Carimbo “PUBLICADO · [data]”", qtd: "1", cenas: "2", detalhe: "Mandar fazer. Com almofada de tinta laranja." },
-    { item: "Ampulheta", qtd: "1", cenas: "3 e 10", detalhe: "De preferência de 1 minuto (combina com a fala da cena 10)." },
-    { item: "Fichário (caixa de fichas)", qtd: "1", cenas: "6", detalhe: "Lotado: ~300 fichas do mesmo tamanho do cartão." },
-    { item: "Mesa escura", qtd: "1", cenas: "todas", detalhe: "Grafite ou madeira escura, para o laranja destacar na parede branca." },
-  ] },
-  { grupo: "Impressos", itens: [
-    { item: "Arte do cartão para imprimir", qtd: "1 arquivo", detalhe: "“Andamento · Processo nº [0000000-00.2026…] · nascido em: ____”. Só dados fictícios." },
-    { item: "Texto corrido do roteiro", qtd: "1", detalhe: "Impresso ou no teleprompter, para quem grava." },
+  { grupo: "Gravações de tela (computador da Lexitech)", itens: [
+    { item: "Tela 1 · tribunais e diários monitorados", qtd: "~10 s", cenas: "2", detalhe: "Lista ou painel rolando devagar." },
+    { item: "Tela 2 · a captura chegando", qtd: "~10 s", cenas: "3", detalhe: "Distribuições, publicações e andamentos entrando." },
+    { item: "Tela 3 · a ficha de uma empresa", qtd: "~10 s", cenas: "4", detalhe: "Os processos da empresa reunidos numa consulta." },
+    { item: "Tela 4 · o banco de testemunhas", qtd: "~10 s", cenas: "5", detalhe: "Uma busca mostrando outras ações em que a pessoa aparece." },
+    { item: "Tela 5 · a consulta de uma empresa", qtd: "~10 s", cenas: "6", detalhe: "Empresa fictícia, com um andamento datado desta semana no topo da lista (é ele que acende em laranja na edição)." },
+    { item: "Tela 6 · a modalidade 2", qtd: "~10 s", cenas: "8", detalhe: "<span class='warn'>⚠ depende da modalidade que o cliente confirmar</span>." },
+    { item: "Regra das telas", detalhe: "<span class='warn'>⚠ só dados fictícios</span> e com liberação do cliente. Se não liberar, o editor monta telas parecidas (wireframe) na marca." },
   ] },
   { grupo: "Equipamento", itens: [
-    { item: "2 câmeras (ou celulares) na vertical + 2 tripés", qtd: "2", cenas: "A e B", detalhe: "Rodando juntas no Setup 1." },
-    { item: "Suporte para câmera de cima", qtd: "1", cenas: "C", detalhe: "Tripé com braço horizontal ou suporte de mesa." },
-    { item: "Lente ou modo macro", qtd: "1", cenas: "D" },
-    { item: "Microfone de lapela", qtd: "1" },
-    { item: "Fita crepe", qtd: "1", detalhe: "Marcar o lugar dos tripés e da cadeira." },
+    { item: "2 celulares na vertical + 2 tripés", qtd: "2", cenas: "A e B", detalhe: "Gravando juntos. Sem tripé, apoie numa pilha de livros na altura dos olhos." },
+    { item: "Microfone de lapela", qtd: "1", detalhe: "Se já tiver. Senão, o áudio do celular A, perto de quem fala." },
+    { item: "Texto do roteiro impresso", qtd: "1", detalhe: "Para ensaiar antes. Na gravação, etapa por etapa." },
   ] },
   { grupo: "Pessoas e liberações", itens: [
     { item: "Quem apresenta", detalhe: "<span class='warn'>⚠ nome e cargo a definir</span> (aparecem só no fim)." },
-    { item: "Quem entrevista", detalhe: "Fica ao lado da câmera A; é para onde a pessoa olha no ângulo B." },
-    { item: "Mãos para os planos de mesa", detalhe: "Pode ser outra pessoa. Sem anel ou relógio chamativo." },
-    { item: "Equipe no bastidor + tela de captura", cenas: "5 e 9", detalhe: "<span class='warn'>⚠ pedir liberação ao cliente</span>; só dados fictícios na tela." },
-    { item: "Figurino de quem apresenta", detalhe: "Liso, tons neutros. Nada laranja." },
+    { item: "Quem entrevista", detalhe: "Fica ao lado do celular A; é para onde a pessoa olha no ângulo B." },
+    { item: "Equipe trabalhando normalmente", cenas: "3, 7", detalhe: "<span class='warn'>⚠ liberação</span> de quem aparece; monitores só com dados fictícios." },
+    { item: "Roupa de quem apresenta", detalhe: "Lisa, tons neutros. Nada laranja." },
   ] },
 ];
 
-/* As cenas, na ordem do vídeo. cams = letras; quadros = desenhos (1 ou 2). */
 const CENAS = [
-  { n: 1, t: [0, 5.2], bloco: "Gancho", cams: ["A"], quadros: ["A-cartao"], acao: "segura o cartão na altura do peito; fala desde o primeiro quadro",
-    fala: "Dado jurídico nasce num tribunal. A diferença está na idade com que ele chega até você.",
-    tela: "Título fixo no topo até 5 s: “a vida de um <span class='hl'>dado jurídico</span>”. Depois “<span class='hl'>idade</span>” gigante.", som: "Trilha documental suave desde o 0 s." },
-  { n: 2, t: [5.2, 10.7], bloco: "Capítulo 1 · O nascimento", cams: ["B", "D"], quadros: ["B", "D-carimbo"], acao: "B fala “Primeiro, ele nasce.”; corta para o macro: o carimbo desce em “o tribunal publica”",
-    fala: "Primeiro, ele nasce. Um juiz despacha, o tribunal publica, e pronto: existe um andamento novo no mundo.",
-    tela: "No canto: “Capítulo 1 · <span class='hl'>O nascimento</span>”.", som: "Whoosh na entrada; batida seca do carimbo." },
-  { n: 3, t: [10.7, 14.5], bloco: "O dado envelhece", cams: ["C"], quadros: ["C-ampulheta"], acao: "a mão coloca a ampulheta ao lado do cartão e vira",
-    fala: "A partir desse segundo, ele começa a envelhecer.",
-    tela: "“começa a <span class='hl'>envelhecer</span>”.", som: "Trilha desce meio tom; areia correndo baixinho." },
-  { n: 4, t: [14.5, 18.4], bloco: "Parecem iguais", cams: ["C"], quadros: ["C-troca"], acao: "dois cartões iguais; as mãos trocam os dois de lugar 4 vezes, rápido, e param",
-    fala: "E dado jurídico envelhece sem mudar de cara: o velho e o novo parecem iguais.",
-    tela: "“parecem <span class='hl'>iguais</span>”.", som: "Um tique a cada troca." },
-  { n: 5, t: [18.4, 24.9], bloco: "Capítulo 2 · A busca", cams: ["B", "E"], quadros: ["B", "E"], acao: "B começa a fala; entram 3 planos rápidos de bastidor (mãos, monitor, equipe)",
-    fala: "Com isso, alguém precisa ir buscar. Aqui na Lexitech, quem busca é tecnologia própria, em 57 tribunais e 173 diários oficiais.",
-    tela: "No canto: “Capítulo 2 · <span class='hl'>A busca</span>”. “<span class='hl'>57</span>” e “<span class='hl'>173</span>” gigantes.", som: "Whoosh na entrada." },
-  { n: 6, t: [24.9, 31.7], bloco: "Capítulo 3 · A família", cams: ["C", "D"], quadros: ["C-fichario", "D-fichas"], acao: "a mão encaixa o cartão no fichário; depois o macro corre pelas fichas",
-    fala: "Na sequência, ele entra na base e encontra a família: mais de 50 milhões de processos, e a base não para de crescer.",
-    tela: "No canto: “Capítulo 3 · <span class='hl'>A família</span>”. “<span class='hl'>50 milhões+</span>” gigante.", som: "Whoosh na entrada." },
-  { n: 7, t: [31.7, 35.4], bloco: "O dado chega", cams: ["A"], quadros: ["A-desliza"], acao: "desliza o cartão pela mesa até a lente",
-    fala: "Depois, ele chega na sua consulta. E é aqui que a idade importa.",
-    tela: "“a <span class='hl'>idade</span> importa”.", som: "Impacto curto em “importa”." },
-  { n: 8, t: [35.4, 44.4], bloco: "O insight", cams: ["A"], quadros: ["A-close"], acao: "close, olhar direto; plano longo sem corte, aproximação bem lenta",
-    fala: "Porque quem analisa crédito, risco ou um parceiro não decide sobre o processo. Decide sobre a empresa. E a empresa de hoje só aparece num dado que chegou novo.",
-    tela: "Legenda simples; destaque em “<span class='hl'>empresa</span>” e “<span class='hl'>novo</span>”.", som: "Trilha baixa, sem efeitos." },
-  { n: 9, t: [44.4, 50.2], bloco: "Base viva", cams: ["B", "E"], quadros: ["B", "E"], acao: "B intercalado com 2 planos da equipe trabalhando",
-    fala: "Base viva é isso: um caminho que não para. Tem dado nascendo agora, e tem tecnologia nossa indo buscar.",
-    tela: "“<span class='hl'>base viva</span>” grande → “um caminho que <span class='hl'>não para</span>”.", som: "Trilha volta a subir." },
-  { n: 10, t: [50.2, 56], bloco: "Respiro", cams: ["C", "A"], quadros: ["C-ampulheta-fim", "A-close"], acao: "a mesma ampulheta da cena 3, terminando; corta para o close em “É a informação”",
-    fala: "Esse vídeo durou menos de um minuto, e a ampulheta não parou. No dado jurídico, idade não é detalhe. É a informação.",
-    tela: "“a ampulheta <span class='hl'>não parou</span>” → “é a <span class='hl'>informação</span>”.", som: "A trilha some 0,3 s antes de “É a informação”." },
-  { n: 11, t: [56, 63], bloco: "CTA e nome", cams: ["A"], quadros: ["A"], acao: "médio, olhando para a lente",
-    fala: "Na sua empresa, alguém confere de quando é o dado antes de decidir? Comenta aqui. Eu sou [nome], [cargo] da Lexitech.",
-    tela: "“de <span class='hl'>quando</span> é o dado?”. Nome e cargo em lower third a partir de 60 s. Fade para grafite + logo Lexitech.", som: "A trilha resolve." },
+  { n: 1, t: [0, 4.5], bloco: "Promessa", cams: ["A"], quadros: ["A"], acao: "médio, falando com a lente desde o primeiro quadro",
+    fala: "Isso é o que acontece aqui na Lexitech pra um dado jurídico chegar fresco até você.",
+    tela: "Título fixo no topo até 4,5 s: “por dentro da <span class='hl'>base viva</span>”. Depois “<span class='hl'>fresco</span>”.", som: "Trilha documental desde o 0 s." },
+  { n: 2, t: [4.5, 10.5], bloco: "Etapa 1 · Monitorar", cams: ["B", "A", "T"], quadros: ["B-janela", "T"], acao: "B na 1ª frase; A no ganho (“O seu time…”); Tela 1 na janela do terço de cima",
+    fala: "Primeiro, a gente monitora 57 tribunais e 173 diários oficiais. O seu time não precisa abrir site de tribunal nenhum.",
+    tela: "“<span class='hl'>57</span> tribunais” → “<span class='hl'>173</span> diários” gigantes. Tela 1.", som: "Whoosh na entrada da janela." },
+  { n: 3, t: [10.5, 18], bloco: "Etapa 2 · Capturar", cams: ["B", "E", "T"], quadros: ["B-janela", "E"], acao: "B; 2 planos rápidos de bastidor (monitor, mãos no teclado); Tela 2 na janela",
+    fala: "Na sequência, a captura, com tecnologia própria e sem depender de terceiros. Saiu andamento novo de um parceiro seu, ele entra na base.",
+    tela: "“tecnologia <span class='hl'>própria</span>” → “andamento <span class='hl'>novo</span>”. Tela 2.", som: "Whoosh." },
+  { n: 4, t: [18, 26.5], bloco: "Etapa 3 · Organizar", cams: ["A", "T"], quadros: ["A-janela", "T"], acao: "A; Tela 3 (ficha da empresa com os processos) na janela",
+    fala: "Com isso em mãos, a gente organiza cada dado no processo certo, numa base com mais de 50 milhões de processos. Você vê a empresa inteira numa consulta só.",
+    tela: "“<span class='hl'>50 milhões+</span>” gigante → “numa consulta <span class='hl'>só</span>”. Tela 3.", som: "Whoosh." },
+  { n: 5, t: [26.5, 35], bloco: "Etapa 4 · Cruzar", cams: ["B", "T"], quadros: ["B-janela", "T"], acao: "B; Tela 4 (banco de testemunhas) na janela",
+    fala: "Depois, a gente cruza testemunha, réu, autor e advogados: mais de 1 milhão de testemunhas. O seu jurídico prepara a audiência conhecendo o histórico de quem vai depor.",
+    tela: "“testemunha · réu · autor · advogados” empilhando → “<span class='hl'>1 milhão+</span>”. Tela 4.", som: "Whoosh." },
+  { n: 6, t: [35, 46.5], bloco: "A vantagem, na prática", cams: ["A", "T"], quadros: ["A-janela", "T-consulta"], acao: "A, mais perto; Tela 5: a consulta de uma empresa fictícia, com o andamento mais recente acendendo em laranja",
+    fala: "Na prática, é assim: a empresa pediu crédito hoje, o parceiro assina amanhã. Você abre a consulta e vê o andamento que saiu essa semana, e não o que era verdade no ano passado. Isso é decidir com vantagem.",
+    tela: "“pediu crédito <span class='hl'>hoje</span>” → “assina <span class='hl'>amanhã</span>” → na tela, a linha “[data desta semana] · andamento” acende em laranja → “decidir com <span class='hl'>vantagem</span>”.", som: "Trilha baixa; um clique quando a linha acende." },
+  { n: 7, t: [46.5, 50.5], bloco: "Gente de verdade", cams: ["E"], quadros: ["E-sala", "E"], acao: "3 planos de bastidor: sala vista de longe, alguém olhando o monitor, duas pessoas conversando sobre a tela",
+    fala: "E por trás da tecnologia, tem uma equipe cuidando da saúde dessa base.",
+    tela: "“a <span class='hl'>saúde</span> da base”.", som: "Trilha sobe." },
+  { n: 8, t: [50.5, 56], bloco: "A outra modalidade", cams: ["B", "T"], quadros: ["B-janela", "T"], acao: "B, sorrindo de leve; na janela, a tela da modalidade 2",
+    fala: "Ou, se a sua empresa preferir, [modalidade 2: por exemplo, a gente entrega esses dados direto no sistema de vocês].",
+    tela: "<span class='warn'>⚠ confirmar com o cliente as modalidades</span>. Palavra da modalidade em laranja.", som: "Whoosh." },
+  { n: 9, t: [56, 60], bloco: "Fecho", cams: ["A"], quadros: ["A-close"], acao: "close (tripé mais perto), olhar direto",
+    fala: "Base viva é isso: dado jurídico com origem conhecida, e servido fresco.",
+    tela: "“<span class='hl'>base viva</span>” → “servido <span class='hl'>fresco</span>”.", som: "A trilha some 0,3 s antes de “fresco”." },
+  { n: 10, t: [60, 67], bloco: "CTA e nome", cams: ["A"], quadros: ["A"], acao: "médio, olhando para a lente",
+    fala: "Na sua empresa, o dado que aprova um parceiro é de quando? Comenta aqui. Eu sou [nome], [cargo] da Lexitech.",
+    tela: "“é de <span class='hl'>quando</span>?”. Nome e cargo em lower third a partir de 63 s. Fade para grafite + logo Lexitech.", som: "A trilha resolve." },
 ];
 
-/* Ordem de gravação, por montagem de câmera. */
 const GRAVACAO = [
-  { cams: ["A", "B"], titulo: "As duas câmeras juntas", como: "A frontal e B em perfil rodando ao mesmo tempo. Quem entrevista fica ao lado da câmera A.", takes: [
-    { o: "Texto inteiro, do começo ao fim", x: "2 takes", cena: "1–11" },
-    { o: "Só o gancho, com o cartão na mão", x: "3 a 5 takes", cena: "1" },
+  { cams: ["A", "B"], titulo: "Os dois celulares juntos", como: "A de frente e B em perfil gravando ao mesmo tempo. Quem entrevista fica ao lado do celular A.", takes: [
+    { o: "Texto inteiro, uma etapa por vez (pare e respire entre as etapas)", x: "2 takes", cena: "1–10" },
+    { o: "Só a promessa (“Isso é o que acontece…”)", x: "3 a 5 takes", cena: "1" },
   ] },
-  { cams: ["A"], titulo: "Só a frontal", como: "Mesma posição da câmera A. Para os closes, chegue a câmera mais perto (não use zoom digital).", takes: [
-    { o: "Deslizar o cartão até a lente (tem que parar nítido)", x: "5 takes", cena: "7" },
-    { o: "O insight em close, sem cortar", x: "3 takes", cena: "8" },
-    { o: "“No dado jurídico, idade não é detalhe. É a informação.” em close", x: "3 takes", cena: "10" },
+  { cams: ["A"], titulo: "Só o frontal, em close", como: "Chegue o tripé mais perto (não use zoom).", takes: [
+    { o: "“Na prática, é assim…” até “Isso é decidir com vantagem.”", x: "3 takes", cena: "6" },
+    { o: "“Base viva é isso: dado jurídico com origem conhecida, e servido fresco.”", x: "3 takes", cena: "9" },
   ] },
-  { cams: ["C", "D"], titulo: "Mesa: objetos e mãos", como: "Câmera de cima da mesa (C); depois bem perto (D). Só as mãos em quadro.", takes: [
-    { o: "Carimbo descendo no cartão (macro)", x: "5 takes", cena: "2" },
-    { o: "Colocar a ampulheta e virar; continue gravando até a areia acabar (serve para a cena 10)", x: "2 takes", cena: "3 e 10" },
-    { o: "Trocar os 2 cartões de lugar, 4 vezes", x: "5 takes, velocidades diferentes", cena: "4" },
-    { o: "Encaixar o cartão no fichário + macro passando pelas fichas", x: "3 takes", cena: "6" },
+  { cams: ["E"], titulo: "Bastidor", como: "Celular na mão, andando devagar. 2–3 s por plano. Equipe trabalhando normal, sem olhar para a câmera.", takes: [
+    { o: "Sala vista de longe, com a equipe nas mesas", x: "3 planos", cena: "7" },
+    { o: "Mãos no teclado · monitor com dados fictícios", x: "3 planos", cena: "3" },
+    { o: "Alguém olhando o monitor · duas pessoas conversando sobre a tela", x: "3 planos", cena: "7" },
   ] },
-  { cams: ["E"], titulo: "Bastidor", como: "Câmera na mão, ~3 s por plano. Só depois da liberação do cliente.", takes: [
-    { o: "Mãos digitando", x: "3 planos", cena: "5 e 9" },
-    { o: "Monitor da captura (dados fictícios)", x: "3 planos", cena: "5 e 9" },
-    { o: "Pessoa da equipe olhando a tela · sala vista de longe", x: "3 planos", cena: "5 e 9" },
+  { cams: ["T"], titulo: "Gravação de tela", como: "No computador, com dados fictícios. Rolagem lenta, ~10 s cada.", takes: [
+    { o: "Telas 1 a 6 (ver Materiais)", x: "6 gravações", cena: "2–6 e 8" },
   ] },
 ];
 
 const EDICAO = {
   intencao: [
-    "O dado é o cartão: ele nasce no carimbo, envelhece na ampulheta, some entre iguais, entra no fichário e chega até quem assiste. <span class='why'>É a história do vídeo; os objetos são a locação.</span>",
-    "Os 3 capítulos com o mesmo molde: whoosh + “Capítulo N · nome” no canto + a ação.",
-    "Palavra-chave em laranja a cada 5–10 s; números gigantes: 57, 173, 50 milhões+.",
-    "Cena 8 sem corte. Cena 10 com a ampulheta voltando (callback da cena 3) e a trilha sumindo antes da última frase.",
-    "Nenhum dado real. Nome e cargo só no fim. Um pedido só.",
+    "É o passo a passo da empresa: monitorar → capturar → organizar → cruzar, e cada etapa termina no ganho do cliente. <span class='why'>O público já sabe que dado envelhece; o que ele não sabe é como a Lexitech trabalha e o que ele ganha com isso.</span>",
+    "Cena 6 é o coração: a vantagem tem que ser sentida. A linha do andamento desta semana acende em laranja na tela da consulta.",
+    "Cada etapa: troca de câmera (A ↔ B) + a tela do sistema numa janela arredondada no terço de cima, acima da cabeça.",
+    "Palavra-chave em laranja a cada 5–10 s; números gigantes: 57, 173, 50 milhões+, 1 milhão+.",
+    "A equipe aparece na cena 7 (e no meio da cena 3): é a prova de que existe gente por trás.",
+    "Cena 8 apresenta a outra forma de contratar (como no vídeo de referência). “Fresco” abre e fecha o vídeo. Nenhum dado real. Nome e cargo só no fim. Um pedido só.",
   ],
   padrao: [
     ["Legenda", "1–3 palavras, empilhando. SF Pro Display Light (ou Inter)."],
     ["Destaque", "Semibold laranja #FF8B00. Sobre a parede branca, legenda em grafite #121820 (nunca preto puro)."],
-    ["Título fixo", "“a vida de um dado jurídico” no topo, só nos primeiros 5 s."],
+    ["Janela das telas", "Cantos arredondados, sombra leve, no terço de cima; entra com whoosh."],
+    ["Título fixo", "“por dentro da base viva” no topo, só nos primeiros 4,5 s."],
     ["Lower third", "Base grafite #121820 com fio laranja; nome em Semibold, cargo em Light."],
     ["Fecho", "Fade para grafite + logo Lexitech."],
   ],
   livre: [
+    "Que trecho de cada gravação de tela usar e se troca de tela a cada 1–2 s dentro da etapa.",
     "Animação das legendas e dos números, desde que o laranja continue sendo o destaque.",
-    "Sons de objeto (carimbo, areia, tiques) e a trilha, sempre abaixo da voz.",
     "Quais planos de bastidor usar e em que ordem.",
-    "Cortar ou estender uma cena se o ritmo pedir (limite de 70 s).",
+    "Cortar ou estender uma etapa se o ritmo pedir (limite de 70 s).",
   ],
 };
 
@@ -278,7 +263,7 @@ const MARCA = { logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAbgAAAB1CAY
 /* ---------- desenhos 9:16 (silhueta anônima, sem rosto) ---------- */
 const NS = "http://www.w3.org/2000/svg", W = 90, H = 160;
 const el = (tag, a = {}, p) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
-const C = { parede: "#efefec", parede2: "#e3e4e1", corpo: "#8a909a", mesa: "#3a3f47", papel: "#f4f1ea", linha: "#cfc9bc", ink: "#121820" };
+const C = { parede: "#efefec", parede2: "#e3e4e1", corpo: "#8a909a", mesa: "#a8957e", papel: "#f4f1ea", linha: "#cfc9bc", ink: "#121820" };
 function parede(s) { el("rect", { width: W, height: H, fill: C.parede }, s); el("rect", { y: H * .55, width: W, height: H * .45, fill: C.parede2 }, s); }
 function pessoa(s, cx, hy, k) {
   el("circle", { cx, cy: hy, r: 8.5 * k, fill: C.corpo }, s);
@@ -294,24 +279,19 @@ function cartao(s, x, y, w, h, rot = 0, carimbo = false) {
   if (carimbo) el("rect", { x: x + w * .42, y: y + h * .64, width: w * .46, height: h * .22, rx: 1, fill: "none", stroke: "var(--tela)", "stroke-width": 1.1 }, g);
 }
 function mao(s, x, y, r = 0) { const g = el("g", { fill: "#c9ab92", transform: `translate(${x} ${y}) rotate(${r})` }, s); el("ellipse", { cx: 8, cy: 0, rx: 12, ry: 9 }, g); el("rect", { x: -15, y: -4, width: 15, height: 5, rx: 2.5 }, g); el("rect", { x: -13, y: 2, width: 13, height: 4.5, rx: 2.2 }, g); }
-function ampulheta(s, x, y, fim) { el("circle", { cx: x, cy: y, r: 12, fill: "#7a5a3a" }, s); el("circle", { cx: x, cy: y, r: 9, fill: "#dfe9ef" }, s); el("circle", { cx: x, cy: y, r: fim ? 8 : 3, fill: "#d8b77a" }, s); }
 function texto(s, txt) { el("rect", { x: 10, y: 12, width: 70, height: 15, rx: 2, fill: "rgba(255,139,0,.14)", stroke: "var(--tela)", "stroke-width": .7 }, s); el("text", { x: 45, y: 22.5, "text-anchor": "middle", fill: "#121820", "font-family": "Plus Jakarta Sans, Arial", "font-weight": 800, "font-size": 6.4 }, s).textContent = txt; }
 function seta(s, x1, y1, x2, y2) { const g = el("g", { stroke: "var(--tela)", "stroke-width": 1.4, fill: "none", "stroke-linecap": "round" }, s); el("line", { x1, y1, x2, y2 }, g); const a = Math.atan2(y2 - y1, x2 - x1), L = 4; el("path", { d: `M${x2 - L * Math.cos(a - .5)} ${y2 - L * Math.sin(a - .5)} L${x2} ${y2} L${x2 - L * Math.cos(a + .5)} ${y2 - L * Math.sin(a + .5)}` }, g); }
+function janela(s, y = 8) { el("rect", { x: 12, y, width: 66, height: 40, rx: 5, fill: "#1C2430" }, s); el("rect", { x: 18, y: y + 7, width: 30, height: 3, fill: "var(--tela)" }, s); for (let yy = y + 15; yy < y + 36; yy += 5) el("rect", { x: 18, y: yy, width: 50, height: 2, fill: "#3a4452" }, s); }
 const DESENHOS = {
-  "A": s => { parede(s); pessoa(s, 45, 62, 1.45); mesa(s, 120); },
-  "A-cartao": s => { parede(s); pessoa(s, 45, 62, 1.45); mesa(s, 120); cartao(s, 36, 90, 18, 24); texto(s, "título fixo"); },
+  "A": s => { parede(s); pessoa(s, 45, 70, 1.45); },
+  "A-janela": s => { parede(s); pessoa(s, 45, 82, 1.35); janela(s); },
   "A-close": s => { parede(s); pessoa(s, 45, 72, 2.6); },
-  "A-desliza": s => { parede(s); pessoa(s, 45, 56, 1.3); mesa(s, 100); cartao(s, 31, 114, 28, 26, 0, true); seta(s, 45, 103, 45, 112); },
-  "B": s => { parede(s); perfil(s, 36, 70, 1.7); seta(s, 58, 70, 78, 70); },
-  "C": s => { tampo(s); cartao(s, 18, 46, 54, 70, -5, true); mao(s, 80, 120, -25); },
-  "C-ampulheta": s => { tampo(s); cartao(s, 12, 52, 36, 50, -6, true); ampulheta(s, 66, 72); mao(s, 82, 92, -20); },
-  "C-troca": s => { tampo(s); cartao(s, 8, 54, 34, 48, 0, true); cartao(s, 48, 54, 34, 48, 0, true); seta(s, 22, 48, 66, 48); seta(s, 66, 110, 22, 110); },
-  "C-fichario": s => { tampo(s); el("rect", { x: 12, y: 44, width: 66, height: 90, rx: 2, fill: "#6b4a2e" }, s); for (let y = 50; y < 128; y += 3.2) el("rect", { x: 16, y, width: 58, height: 1.6, fill: "#e9e4d8" }, s); cartao(s, 30, 18, 30, 30, 0, true); seta(s, 45, 50, 45, 58); },
-  "C-ampulheta-fim": s => { tampo(s); ampulheta(s, 45, 78, true); },
-  "D": s => { tampo(s); cartao(s, 6, 30, 78, 110, 0, true); },
-  "D-carimbo": s => { tampo(s); cartao(s, 8, 50, 74, 96, 0, true); el("rect", { x: 44, y: 14, width: 24, height: 34, rx: 3, fill: "#5b3b22" }, s); el("rect", { x: 41, y: 46, width: 30, height: 6, rx: 1, fill: "#222" }, s); },
-  "D-fichas": s => { tampo(s); for (let y = 10; y < 150; y += 7) el("rect", { x: 4, y, width: 82, height: 4, fill: y > 60 && y < 90 ? "#f4f1ea" : "#8f8a80" }, s); },
+  "B": s => { parede(s); perfil(s, 36, 76, 1.7); seta(s, 58, 76, 78, 76); },
+  "B-janela": s => { parede(s); perfil(s, 36, 86, 1.6); janela(s); },
+  "T-consulta": s => { parede(s); el("rect", { x: 12, y: 20, width: 66, height: 70, rx: 5, fill: "#1C2430" }, s); el("rect", { x: 18, y: 27, width: 34, height: 3, fill: "#f6f6f6" }, s); el("rect", { x: 16, y: 36, width: 58, height: 9, rx: 1.5, fill: "var(--tela)" }, s); for (let yy = 50; yy < 86; yy += 7) el("rect", { x: 18, y: yy, width: 52, height: 2.4, fill: "#3a4452" }, s); },
+  "T": s => { parede(s); janela(s, 20); el("text", { x: 45, y: 90, "text-anchor": "middle", fill: "#121820", "font-family": "Arial", "font-weight": 700, "font-size": 7 }, s).textContent = "tela na janela"; el("text", { x: 45, y: 100, "text-anchor": "middle", fill: "#706F6F", "font-family": "Arial", "font-size": 6 }, s).textContent = "(edição)"; },
   "E": s => { el("rect", { width: W, height: H, fill: "#d9dbd8" }, s); el("rect", { x: 8, y: 40, width: 74, height: 46, rx: 2, fill: "#1C2430" }, s); el("rect", { x: 14, y: 48, width: 40, height: 3, fill: "var(--tela)" }, s); for (let y = 56; y < 80; y += 6) el("rect", { x: 14, y, width: 56, height: 2.4, fill: "#3a4452" }, s); mao(s, 30, 112, 10); mao(s, 64, 116, -10); },
+  "E-sala": s => { parede(s); [[22, 60], [62, 64]].forEach(([x, y]) => { pessoa(s, x, y, .8); }); el("rect", { x: 0, y: 92, width: W, height: 10, fill: "#a8957e" }, s); el("rect", { x: 8, y: 74, width: 22, height: 16, rx: 1, fill: "#1C2430" }, s); el("rect", { x: 52, y: 76, width: 22, height: 16, rx: 1, fill: "#1C2430" }, s); el("rect", { x: 0, y: 102, width: W, height: H - 102, fill: C.parede2 }, s); },
 };
 function quadro(nome) { const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": nome }); (DESENHOS[nome] || DESENHOS[nome[0]])(svg); return svg; }
 
