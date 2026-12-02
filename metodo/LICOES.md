@@ -17,6 +17,11 @@ Formato:
 
 ---
 
+## 2026-12-02 — roteiros/2026-12-02-lexitech-base-viva.md → promovida
+- **Eu fiz:** reaproveitei, no roteiro 1 da Lexitech, peças do rascunho que estava em outra branch (claude/peaceful-turing-8n0bzd) e no PDF de contexto: "dado velho não tem cheiro", "foto antiga × retrato de hoje", "o tribunal publica, a gente vai buscar", a lista Tamanho / Alcance / Idade da informação e a definição "grande, atual e de origem conhecida".
+- **O certo é:** "Eu quero que você esqueça totalmente todos os roteiros que foram criados naquela branch. Eu quero uma coisa totalmente nova, diferente."
+- **Regra geral:** roteiro nasce do zero, do cânone (`FORMATOS-VALIDADOS.md`) + identidade do cliente + tema/objetivo. Rascunhos antigos (outras branches, roteiros que vêm dentro de PDFs de contexto, versões anteriores) não são fonte: nada de ganchos, metáforas, frases, listas ou estrutura deles, a não ser que o dono peça. Quando o dono pedir de novo um roteiro, o novo tem que ser diferente do anterior em formato, gancho e metáfora.
+
 ## 2026-12-02 — analises/2026-12-02-* (lote de treino de roteiro, 12 vídeos) → promovida
 - **Eu fazia:** roteiro partindo do esqueleto de um único vídeo analisado, com voz e formato misturados (a referência de formato era o vídeo de 2026-10-28).
 - **O certo é:** "esqueça tudo que você tinha com relação a formato validado e utilize esses formatos validados aí para criação de conteúdo." "Não pega como base para criar os seus padrões a tonalidade de voz… essa skill eu quero que seja algo na qual eu coloque a identidade do meu cliente e você use a identidade do meu cliente, a estrutura que ele fala, o jeito que ele é, e molde a forma com a qual ele fala para trazer um formato validado."

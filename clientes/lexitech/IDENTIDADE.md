@@ -34,7 +34,7 @@
   - a palavra **"convidado(s)"** nos roteiros e materiais.
 - **Testemunha é preparo, não denúncia.** Ser testemunha mais de uma vez é permitido (Súmula 357 do TST). Nunca acusar.
 - **Nenhum dado real** de pessoa ou processo nas peças. Mockups com dado fictício entre colchetes.
-- **Assinatura do dono nos ganchos:** o toque inesperado no fim da frase, no lugar da palavra óbvia (ex.: "dado velho não tem cheiro").
+- **Assinatura do dono nos ganchos:** o toque inesperado no fim da frase, no lugar da palavra óbvia.
 - **Como o conteúdo nasce:** de uma situação real que o público reconhece (a análise de um parceiro, um rol de testemunhas, uma consulta com dado velho) → o produto entra como resposta, nunca como anúncio. Tema nunca é "3 dicas de…" (lista de 3 dentro do roteiro tudo bem).
 - **Exemplos de falas aprovadas (régua de tom):**
   - "Mais de 50 milhões de processos na base. E ela não para de crescer." (faixa do perfil, aprovada pelo cliente)
