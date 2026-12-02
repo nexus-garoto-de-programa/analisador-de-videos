@@ -17,6 +17,11 @@ Formato:
 
 ---
 
+## 2026-12-02 — roteiros/2026-12-02-lexitech-vida-de-um-dado.md
+- **Eu fiz:** roteiro com o cenário-base "escritório" e quase nenhuma saída visual; a personificação do dado ficou só na fala.
+- **O certo é:** "nesse cliente da Lexitech, o cenário vai ser um escritório… uma parede branca… o fundo não vai ser muito bem elaborado. Então, trazer objetos para incrementar a criação do conteúdo talvez seja interessante. Todos os conteúdos deles vão ser nesse mesmo ambiente."
+- **Regra geral:** antes de escrever, saber o cenário real do cliente (está no `IDENTIDADE.md`). Quando o cenário é único e neutro, os **objetos de cena** fazem o papel da locação: cada conteúdo ganha um objeto-símbolo que encena a ideia (top-down, macro, mão entrando em quadro, objeto passando de mão em mão), e a mesa vira o segundo "cenário". A metáfora do roteiro tem que existir como objeto, não só na fala.
+
 ## 2026-12-02 — roteiros/2026-12-02-lexitech-base-viva.md → promovida
 - **Eu fiz:** reaproveitei, no roteiro 1 da Lexitech, peças do rascunho que estava em outra branch (claude/peaceful-turing-8n0bzd) e no PDF de contexto: "dado velho não tem cheiro", "foto antiga × retrato de hoje", "o tribunal publica, a gente vai buscar", a lista Tamanho / Alcance / Idade da informação e a definição "grande, atual e de origem conhecida".
 - **O certo é:** "Eu quero que você esqueça totalmente todos os roteiros que foram criados naquela branch. Eu quero uma coisa totalmente nova, diferente."

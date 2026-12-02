@@ -46,7 +46,8 @@
 - **Fontes:** SF Pro Display (fallback Inter). Títulos em Light com 1–3 palavras-chave em Semibold laranja; números de estatística enormes em Semibold.
 - **No vídeo:** palavras-chave grandes em laranja a cada 5–10 s; lower third com base grafite e fio laranja; fechamento com fade para grafite e logo. Símbolo (3 ondas laranja) pode vazar como marca d'água (laranja 10–15% sobre grafite).
 - **Prancheta:** continua com a marca Nexus; só os destaques de texto nos desenhos usam o laranja da Lexitech.
-- **Cenário-base disponível:** escritório/sala de reunião da Lexitech (a confirmar com o cliente).
+- **Cenário (único, para todos os conteúdos):** escritório da Lexitech, **parede/fundo branco** com iluminação montada. O fundo não vai ser elaborado e **não muda de um conteúdo para outro**.
+- **Como variar com cenário único:** a variação vem de **objetos de cena** (cada conteúdo tem o seu objeto-símbolo), de uma **mesa** à frente de quem grava (vira a superfície dos planos de cima e dos macros), dos 2 ângulos (frontal e 3/4), dos planos **de cima (top-down) e macro** na mesa, das telas do sistema e do bastidor da equipe. Superfície sugerida: mesa escura (grafite ou madeira escura) para o laranja e os objetos destacarem sobre o fundo branco.
 - **Figurino:** profissional, sóbrio (sem estampa que roube a cena).
 
 ## Recursos de gravação
