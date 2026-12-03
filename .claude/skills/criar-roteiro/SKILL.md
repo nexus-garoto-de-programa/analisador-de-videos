@@ -76,6 +76,7 @@ A prancheta é interna (equipe e editor). Para o **cliente**, gere à parte o do
 `templates/aprovacao-cliente.html` → `roteiros/AAAA-MM-DD-<cliente>-aprovacao-cliente.{html,pdf}`, em A4 de pé, com a
 marca Nexus: capa (o pedido, as telas do vídeo em 5 momentos, a lista de roteiros e a situação de cada um, como
 aprovar) → o texto falado palavra por palavra e o que aparece → como vai ser a gravação + o que precisamos de vocês +
-perguntas (as pendências ⚠, escritas para o cliente) → legenda do post → aprovação (aprovado / com ajustes / refazer,
-comentários, nome e data). Sem jargão interno (letras de câmera, nome de formato, vídeo de referência, lições).
+perguntas (as pendências ⚠, escritas para o cliente), com a legenda do post junto do texto falado, e no fim
+"para aprovar, é só responder pelo WhatsApp". **Nada para preencher** (sem linhas, caixas de marcar ou campo de
+assinatura): o documento vai em PDF pelo WhatsApp. Só gere o documento do cliente **depois que o dono aprovar** o roteiro. Sem jargão interno (letras de câmera, nome de formato, vídeo de referência, lições).
 Publique com `capabilities: {downloads: true}` e o PDF em `files` para o botão "Baixar PDF".

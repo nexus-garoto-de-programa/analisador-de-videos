@@ -17,6 +17,12 @@ Formato:
 
 ---
 
+## 2026-12-03 — roteiros/2026-12-03-lexitech-aprovacao-cliente.html
+- **Eu fiz:** documento do cliente com linhas para responder, caixas de marcar e página de aprovação com nome e data.
+- **O certo é:** "eu não quero que tenha nada de tipo espaço para o cliente escrever… isso vai ser enviado pelo próprio WhatsApp em formato de PDF." E: roteiros novos primeiro só para o dono; o documento do cliente sai depois da aprovação dele.
+- **Regra geral:** documento do cliente = PDF para ler no celular, sem nada para preencher; a aprovação e as respostas vêm por mensagem. Fluxo: roteiro + prancheta (interno) → aprovação do dono → documento do cliente.
+
+
 ## 2026-12-02 — roteiros/2026-12-02-lexitech-por-dentro-da-base-viva.md → promovida
 - **Eu fiz:** roteiro "a vida de um dado jurídico": o dado nasce no tribunal, envelhece, parece igual ao velho… Contei o que acontece com o dado, e não como a empresa faz. Usei o F8 só de nome: sem as telas do entregável no terço de cima, sem o ganho do cliente, sem a outra modalidade.
 - **O certo é:** "você está contando uma coisa que… o nosso público… já sabe. Isso não é novidade para ele. A gente tem que contar como que a gente faz isso. O processo, o nosso formato." "No vídeo ele fala sobre o plano tático de canais. Aí mostra os wireframes deles… no terço superior." "Eles trazem… uma tatilidade… a pessoa consegue sentir o resultado… uma vantagem competitiva." "Eles contam sobre a empresa deles… tem uma modalidade de trabalho, mas se a pessoa optar por outra modalidade, eles fazem dessa outra também." E: o ticket da referência (a partir de ~R$ 45 mil) é parecido com o da Lexitech para empresas.
