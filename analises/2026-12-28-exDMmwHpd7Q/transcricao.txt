@@ -1,0 +1,270 @@
+Bod Opus 5 .6 just dropped and everyone claims it can edit pro -level motion graphics inside
+a regular chat window with zero code.
+Today I'm testing it on my own reels and video editing to find out if it actually holds
+up and if it's worth paying for.
+Hi, I'm Karima and welcome back to my creative space.
+Motion design is usually the hardest bottleneck in making content and yet it's the exact
+thing that gets brands paying real money for tutorials, breakdowns and sponsored videos.
+Most creators either spend months stuck in tutorials or burn days inside an editor just
+to get one clean video out.
+By the end of this video, you'll know how to run the exact workflow I use inside Cloud
+Opus 5 .6 to edit reels, shorts and YouTube videos straight inside a chat window so you
+can level up your own channel or pitch polish work to brands right away.
+Stick around until the very end because I'm testing Opus on two completely different
+difficulty levels, breaking down the exact talking costs and time it took and I'm also
+giving away my custom motion skills I engineered for my own videos completely for free.
+Grab your drink, open your laptop and let's get straight into it.
+Step 1, the setup.
+Before we edit a single second of footage, you need to understand one thing that stops
+90 % of beginners before they even open a chat.
+You don't need cloud code, you don't need After Effects, you don't need
+Premiere Pro and you're not waiting a single line of code today.
+Everything you're about to see happens inside a normal chat window in Cloud.
+Right now, Cloud Opus 5 .6 is blowing up because it isn't just a simple text chat bot anymore.
+It can build 3D spaces, playable games and seriously complex motion graphics that used
+to take weeks of work and years of technical skill.
+That's the whole setup.
+But before you open the chat, there's one step almost everyone skips and it's the
+exact reason most people try this once and assume AI editing doesn't work.
+Use Case 1 is the format every creator actually needs every week that's taking a raw, unedited
+vertical talking head video and turning it into a high retention Instagram reel or YouTube
+short.
+First you have to film your base clip.
+I have already recorded a talking head video I would actually post to my page.
+Now if you just drop that raw video straight into a chat and type add motion graphics,
+the result is going to look super basic because the model has no clue what your
+taste is yet.
+But before you ever touch the prompt box, you have to lock your visual style, the exact
+fonts, color palette, gradients, cutouts and transitions you want to see on the screen.
+Now the easiest way to build your style library takes zero design background.
+Whenever you're scrolling social media, save posts from pages sharing motion design
+breakdowns, typography styles and some edits until you have a small folder of
+photo and video references.
+And if you ever feel weird about pulling references from other creators, don't
+overthink it.
+Using references isn't about copying someone else's edit, it's about taking
+strong visual ideas as foundations and adapting them to fit your own channel, your
+own brand and your own personality.
+That is literally how every great edit on social media gets made, whether you're
+building it by hand or directing it in an AI chat.
+Now that our references are ready, let's open Claude, select opens 5 .6 and drop
+everything into one clean chat.
+First, my raw unedited
+talk ahead video.
+Second, the full script.
+And third, a bunch of photo and video
+references.
+Even with good references, this is where most people go wrong.
+If you
+just drop your references into the chat and don't give clear instructions, the
+AI tries to match everything together into a mess.
+So I just write out what I
+want from each reference in my own words.
+And right before I hit send, I attach one
+less file.
+That's my custom motion skill.
+Look, I'll be honest with you.
+I actually
+edit a lot of my own YouTube shorts inside AI chatbots.
+And after months of
+testing what works best, I engineered this specific skill with all my layout rules,
+pacing logic, and animation logic baked right into it.
+And remember, I'm dropping
+this exact skill for you completely for free at the end of the video.
+I took
+Claude to run with that skill and hit send.
+Let's see what comes back on our first
+try.
+Turns out creativity is not random.
+It's literally just spotting connections
+between things.
+This is a 1940 playbook by James Webb Young, the first advertising
+professor in the whole world.
+Okay, I got my video from Claude and looking
+closely at what it handled right away, it stripped out every single pause,
+synced the captions cleanly to my own voice, and pulled the exact colors
+and typography from the references I assigned.
+Looks pretty solid for the first
+try, right?
+Now try to look closer.
+So watching that first edit back like a real
+creator, there's one clear problem holding it back.
+So it feels a bit
+empty.
+Clean cuts and text cards are fine, but on Instagram and Shorts,
+staring at flat graphics without real visual moments makes the viewer scroll
+right past inside three seconds.
+I really don't feel like hunting through stock
+footage websites for an hour.
+So I'm just going to connect Higgs Hold MCP
+straight to Claude.
+If you haven't heard of MCP before, don't let the name
+confuse you.
+It's just a bridge that lets Claude generate videos like B -Rolls
+right inside the same chat.
+Setting it up takes two clicks.
+So just open up
+connectors in your settings, paste the Higgs Hold MCP link, connect your
+account, and you're pretty much done.
+Now I'll go straight back into the same
+chat for our iteration.
+I write out the exact fixes I want, point out the
+parts I actually like so it doesn't get touched, and ask Claude to generate a few
+visuals with Higgs Fill to fill out the empty spots and make the whole edit
+feel way more dramatic.
+Okay, wait, hold up guys.
+Stop everything.
+You guys actually
+have to see what I got.
+Turns out creativity is not random.
+It's literally
+just spotting connections between things.
+This is a 1940 playbook by James
+Webb Young, the first advertising professor in the whole world.
+Let's
+look next to version 2 after adding Higgs Hold visuals and tightening the
+pacing.
+Look at the jump between these two cuts.
+Either way, the fact that Claude
+just edited a full vertical reel from scratch with custom AI B -Rolls without
+me touching an editing timeline is still wild to me.
+Everything so far though
+was just a warm up because vertical reels are short, centered, and
+forgiving.
+Next we're throwing a way harder test at OPUS 5 .6 and you
+have actually watched the result without even realizing it.
+it.
+Real quick, before I reveal how we built
+the hardest edit in this video,
+people DM me every single day asking how I come up
+with viral ideas, how I generate my videos,
+and how I grew my audience to over one million followers
+in just six months.
+I finally put everything I actually do.
+That's my idea system, my AI workflows,
+and my virality techniques into one full course.
+If you want the exact system,
+the link is down in the description.
+Use case number two, editing YouTube videos.
+Now let's talk about why editing YouTube videos
+is on a completely different level from vertical reels.
+Brands and YouTubers pay serious money
+for long form edits.
+That's clean UI animations, 3D depth,
+and smooth transitions that make a video feel expensive.
+Now building those visuals across a full YouTube video
+usually takes days, if not weeks.
+If you can use Claude to edit
+your actual YouTube videos right inside the chat,
+you're cutting out the biggest bottleneck
+in long form content.
+To show you how the workflow runs from start to finish,
+I'm going to walk through it on the opening hook.
+In fact, remember the very first start of this video.
+Claude actually built that, and let me show you how.
+The core inputs actually stay familiar.
+So I gather style references for YouTube hook layouts,
+typography, colors, and clean UI transitions,
+pulling in my raw hook footage.
+I paste the exact script for just the hook section.
+I already have Hixel MCB connected from my AI video layers,
+and I'm going to drop in my custom motion scale,
+which again, I built and used from my own projects,
+and I'm giving it to you completely for free at the end.
+But for a complex widescreen hook,
+there's one extra input that changes everything,
+and almost nobody thinks to use it.
+Before writing anything,
+I actually draw a really quick storyboard on paper
+showing how I pictured the whole scene moving.
+Trying to explain complex motion purely with words
+gets messy fast, whereas one simple sketch
+instantly shows the AI what you're going for.
+Before we run this, let me share three quick rules
+I always include in my motion prompts.
+They're honestly what separates clean edits from a clunky one.
+First is movement speed.
+Basic animations move at one flat pace
+and feel super robotic,
+so I always ask for objects to start sharp,
+slow down softly as they land,
+and blur slightly on the fast moves.
+Second is layering for depth.
+I ask for a slow camera push -in with parallax,
+which basically just means the background moves
+a little slower than the graphics in front,
+so the whole shot feels 3D instead of flat.
+Third, syllable locked sync.
+Every movement and every word appearing on screen
+has to hit on the exact word I speak,
+never a half second late.
+So here's the exact brief I dropped,
+alongside my storyboard,
+references, hook footage,
+stripped, and my skill.
+Okay, hit send,
+and let's see if Claude can actually pull off
+a long form footage.
+Okay, first up, pass one from Claude.
+Look at how it translated the paper's storyboard.
+Claude Opus 5 .6 just dropped,
+and everyone claims it can edit pro -level motion graphics
+inside a regular chat window with zero code.
+Today I'm testing it on my own reels and video editing
+to find out if it actually holds up
+and if it's worth paying for.
+I'm pressing for a first pass, right?
+Now look closer like an editor.
+The core structure for my drawing is there,
+and the 3D layers held together,
+but it still tight enough to open a real
+YouTube video yet.
+So I'm going to stay right in the same chat and send one more focused polish iteration.
+Fix the parts that feel off, even at the speed and smoothness of every movement, make
+the colors and fonts feel cohesive, and push the overall dynamism a bit harder.
+Ok, Claude rebuilt the full sequence from that single message, now let's watch both
+of the versions back to back.
+Claude Opus 5 .6 just dropped and everyone claims it can edit pro -level motion graphics
+inside a regular chat window with zero code.
+Ok guys, look at the difference right there.
+All the text finally looks consistent and that random 3D effect is gone, so it's much cleaner.
+And look at the transitions, they're so smooth now.
+You don't get that weird jump between shots anymore, but my favorite part is the B -roll.
+In the first version, we just had these empty white backgrounds, and now there's actually
+something to look at.
+So the whole hook feels way more interesting.
+Now that you have actually seen the finished results with your own eyes, let me tell you
+one truth, I've been holding back this whole video.
+You guys ask me in the comments all the time how I edit my YouTube videos, how I pull
+off my motion graphics, and you always tell me how clean they look.
+Seriously, thank you so much for that.
+Here is the honest answer.
+This is literally the workflow I use for my videos.
+I'm not a professional motion designer or editor.
+I just figured out how to pair my ideas and the right AI tools.
+Which leaves the last big question I promised to answer at the start.
+How many talk -ins and how much time did both edits actually take on a basic clout plan?
+Moment of truth.
+Let's check the talking costs across both edits.
+Now, let's be completely honest about clout opus 5 .6 because no tool is magic.
+Where opus 5 .6 genuinely wins is speed, zero revision guilt, and the fact that pairing it
+with MCP lets you generate custom b -rolls and full motion graphics inside one single chat.
+Now what you still have to say sharp is your inputs.
+Weak references will give you generic edits and there is no manual timeline.
+If long graphics sit slightly off, you fix it through another iteration.
+More importantly, don't sleep on what you actually watched.
+Right now, visual quality is what separates channels that blow up
+and lend brand deals from channels nobody clicks on.
+And for the first time, you don't need years of technical software training just to get in the room.
+Whether you're building your own audience, making videos for brands,
+or offering video edits to clients, learning how to direct AI motion design right now
+gives you a real practical advantage that compounds on every single video you post.
+Everything from today, the step -by -step guide, my prompts, and my custom motion skill
+is linked for free in the description below so you can test it on your own clip today.
+And if you want the full system behind my ideas, AI workflows, and growth formula past
+1 million followers on Instagram and 150k on YouTube, check out my course right below.
+Leave a comment and tell me, did you notice that the opening of this video was edited by
+Claude, and what should I stress test Opus 5 .6 on next?
+Hit like, subscribe to my creative space, and tag me Chi creators when you try this out.
+Now go make some art, and I'll see you in the next one.
+Bye.
