@@ -17,6 +17,11 @@ Formato:
 
 ---
 
+## 2026-12-28 — roteiros/2026-12-28-me-de-15-minutos-estrategia.md
+- **Eu disse:** título "Me dê 15 minutos e eu monto a estratégia do seu perfil", com cronômetro na tela o vídeo todo (a partir de uma ideia inicial do próprio dono).
+- **O certo é:** "essa parada dos 15 min acho muito paia. quero mudar". O que ele quer mostrar é "como foi que eu montei a estratégia do meu cliente".
+- **Regra geral:** neste roteiro, sem promessa de minutos nem cronômetro; o centro é o caso do cliente.
+
 ## 2026-10-28 — roteiros/2026-10-28-efeito-sonoro-conteudo.md (prancheta)
 - **Eu disse:** quadros soltos em cartões, um por enquadramento, com um boneco de círculos segurando microfone.
 - **O certo é:** "o ideal é que seja de fato como se fosse cada página, em uma folha horizontal: do lado esquerdo o frame (o ângulo) e do lado direito as falas daquela faixa de tempo. Pode mostrar um ângulo ou quatro." Boneco anônimo — "ninguém saber quem é" —, sem ser humanoide detalhado, sem microfone.

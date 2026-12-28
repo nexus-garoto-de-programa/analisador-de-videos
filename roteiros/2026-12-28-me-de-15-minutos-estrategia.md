@@ -3,7 +3,7 @@
 - **Baseado em:** analises/2026-12-28-exDMmwHpd7Q (teste com virada: o gancho é a prova) + formato de título "me dê X minutos e eu…"
 - **Vídeo de referência:** https://www.youtube.com/watch?v=exDMmwHpd7Q
 - **Objetivo:** [CONFIRMAR: contratar a Nexus, inscritos ou lista de contatos?] · **Duração alvo:** 15 min · **Criado em:** 2026-12-28
-- **Status:** rascunho, **com lacunas**
+- **Status:** rascunho, **em revisão**: o dono descartou a ideia dos 15 minutos (título e cronômetro); novo ângulo a escolher
 - **Formato:** YouTube longo, 16:9 (exceção avisada pelo dono; o padrão continua 9:16) · **Tom:** direto com humor
 
 > **Como ler:** `[LACUNA: …]` é fato que só o dono sabe. `[CONFIRMAR]` é sugestão minha, inclusive as 5 etapas: ainda não sei como ele monta uma estratégia de verdade.
