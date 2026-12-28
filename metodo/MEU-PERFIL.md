@@ -13,3 +13,4 @@ o Claude pergunta e preenche aqui.
 - **Editor que eu uso (CapCut, InShot, Premiere…):** CapCut ou Premiere
 - **CTA preferido:**
 - **Limites (não mostro rosto, não falo de X…):**
+- **Como eu crio conteúdo para clientes (o que eu mais falo):** briefing, projeções do cliente, análise de mercado e criar a "vaca roxa" (dito em 2026-12-28; ele disse "e etc.", então a lista não está completa)

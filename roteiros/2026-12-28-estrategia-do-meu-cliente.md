@@ -16,19 +16,19 @@ Cada pedaço da fala vira uma cena, e uma cena se transforma na outra, sem corte
 | 2–5 s | "Eu montei a *estratégia*," | O perfil vira o documento da estratégia, com a frase principal marcada em roxo |
 | 5–8 s | "criei os *conteúdos*," | O documento se abre e os conteúdos giram em volta de você |
 | 8–10 s | "e o perfil ficou *assim*." | Tudo se encaixa no perfil final, em tela cheia |
-| 10–14 s | "Hoje eu vou te mostrar como eu fiz, passo a passo, / sem esconder o *tempero*." | Volta para você; os passos aparecem empilhados ao lado |
+| 10–14 s | "Hoje eu vou te mostrar como eu fiz: do briefing até a *vaca roxa*." | Volta para você; no "vaca roxa", uma vaca roxa passa atrás, sem explicação |
 
 ## 2. O passo a passo
 Mesmo molde em todos: **fala o que fez → mostra na tela → explica o porquê em uma frase.**
-Os passos são uma sugestão de ordem; trocar pelos reais.
+Passos do dono (2026-12-28): briefing, projeções do cliente, análise de mercado, vaca roxa. A ordem e as falas são sugestão.
 
-| Passo | Fala de entrada | Mostrar |
+| Passo | Fala | Mostrar |
 |---|---|---|
-| 1. Entender o cliente | "Primeiro eu descobri quem compra dele. Não quem curte. Quem *compra*." | Perfil antigo e suas anotações |
-| 2. Definir a mensagem | "Depois eu resumi o perfil inteiro em uma frase." | A frase no documento |
-| 3. Escolher os assuntos | "Aí eu escolhi sobre o que ele ia falar, e sobre o que ele ia *parar* de falar." | Lista de assuntos |
-| 4. Criar os conteúdos | "Com isso pronto, criar fica fácil. Olha esse aqui." | Referência → roteiro → conteúdo pronto |
-| 5. Organizar e postar | "E por último, eu coloquei tudo no calendário." | Calendário |
+| 1. Briefing | "Tudo começa no briefing. Eu pergunto *tudo*. O cliente acha que é reunião, mas é quase terapia." | O briefing preenchido |
+| 2. Projeções | "Depois eu quero saber aonde ele quer chegar. Porque conteúdo sem destino é só *passeio*." | As projeções do cliente no documento |
+| 3. Análise de mercado | "Aí eu olho o mercado. O que todo mundo tá fazendo? Ótimo. É isso que a gente *não* vai fazer igual." | Perfis do mercado lado a lado, todos parecidos |
+| 4. Vaca roxa | "E aqui entra a vaca roxa. Você passa por um pasto: vaca, vaca, vaca… e uma *roxa*. Qual você lembra? / A ideia é do Seth Godin. A do meu cliente foi essa aqui." | Pasto com vacas iguais e uma no roxo da Nexus; depois, o diferencial do cliente |
+| 5. Conteúdos | "Só agora eu crio conteúdo. E todo conteúdo tem que ter a *vaca* dentro." | Roteiro → conteúdo pronto |
 
 ## 3. Final
 "Foi assim que eu fiz. / Lembra da abertura deste vídeo? Mesmo processo: primeiro a estratégia, depois o conteúdo. / Se quiser que eu faça no seu perfil, o link tá na descrição."
@@ -36,7 +36,7 @@ Tela: a abertura rebobina e toca de novo, pequena, ao lado.
 
 ## Para gravar
 - [ ] Você, plano médio, 16:9: abertura, entradas dos passos e final
-- [ ] Gravação de tela: perfil, documento da estratégia, roteiro e calendário do cliente
+- [ ] Gravação de tela: perfil, briefing, projeções, análise de mercado e roteiro do cliente
 - [ ] 4 a 6 conteúdos prontos do cliente
 - [ ] Ok do cliente para aparecer
 
