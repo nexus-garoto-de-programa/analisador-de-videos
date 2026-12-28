@@ -17,6 +17,11 @@ Formato:
 
 ---
 
+## 2026-12-28 — roteiros/2026-12-28-vaca-roxa.md (fidelidade à referência)
+- **Eu disse:** roteiro enxuto que cortou blocos da referência; ao comparar, sugeri deixar de fora os dois testes.
+- **O certo é:** "isso que nao tem ou está em falta no meu, quero que tenha" (promessa após o gancho, tentativa → olha de perto → correção → comparação, dois testes e a revelação da abertura).
+- **Regra geral:** simplificar as falas e a explicação, não os blocos da referência. Se cortar algum bloco, avisar na hora. Conferir o roteiro contra a referência antes de dizer que é igual.
+
 ## 2026-12-28 — roteiros/2026-12-28-vaca-roxa.md
 - **Eu disse:** título "Me dê 15 minutos e eu monto a estratégia do seu perfil", com cronômetro na tela o vídeo todo (a partir de uma ideia inicial do próprio dono).
 - **O certo é:** "essa parada dos 15 min acho muito paia. quero mudar". O que ele quer mostrar é "como foi que eu montei a estratégia do meu cliente".
