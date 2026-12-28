@@ -17,10 +17,15 @@ Formato:
 
 ---
 
-## 2026-12-28 — roteiros/2026-12-28-me-de-15-minutos-estrategia.md
+## 2026-12-28 — roteiros/2026-12-28-estrategia-do-meu-cliente.md
 - **Eu disse:** título "Me dê 15 minutos e eu monto a estratégia do seu perfil", com cronômetro na tela o vídeo todo (a partir de uma ideia inicial do próprio dono).
 - **O certo é:** "essa parada dos 15 min acho muito paia. quero mudar". O que ele quer mostrar é "como foi que eu montei a estratégia do meu cliente".
 - **Regra geral:** neste roteiro, sem promessa de minutos nem cronômetro; o centro é o caso do cliente.
+
+## 2026-12-28 — roteiros/2026-12-28-estrategia-do-meu-cliente.md (estrutura)
+- **Eu disse:** roteiro de 13 cenas com exercícios "sua vez", cronômetro, lacunas e virada; depois, quatro ângulos para escolher.
+- **O certo é:** "queria começar o video que nem a moça da referencia: bem foda, só mostrando o que fiz e depois mostrando o passo a passo como que eu faço. simples! não complique."
+- **Regra geral:** roteiro simples. Abertura forte mostrando o resultado, depois o passo a passo. Não empilhar mecânicas que o dono não pediu.
 
 ## 2026-10-28 — roteiros/2026-10-28-efeito-sonoro-conteudo.md (prancheta)
 - **Eu disse:** quadros soltos em cartões, um por enquadramento, com um boneco de círculos segurando microfone.
